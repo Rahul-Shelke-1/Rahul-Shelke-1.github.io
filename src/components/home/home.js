@@ -3,7 +3,7 @@ export function initHomeSection() {
     // Download CV
     document.querySelector(".download-cv-btn")
         .addEventListener("click", () => {
-            window.open("./assets/resume.pdf");
+            window.open("https://drive.google.com/file/d/1CJULed4WyBbyjj_9gmwTr-4_ARqSxKCI/view?usp=sharing");
         });
 
     // View My Work
